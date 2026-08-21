@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Board</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎫 Ticket Board</h1>
+        
+        <div class="form-container">
+            <h2>Create New Ticket</h2>
+            <form id="ticketForm">
+                <input type="text" id="subject" placeholder="Ticket Subject" required>
+                
+                <textarea id="description" placeholder="Describe the issue..." rows="3" required></textarea>
+                
+                <div class="row">
+                    <select id="category" required>
+                        <option value="">Select Category</option>
+                        <option value="Bug">Bug</option>
+                        <option value="Feature">Feature</option>
+                        <option value="Support">Support</option>
+                    </select>
+                    
+                    <select id="priority" required>
+                        <option value="">Select Priority</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+                
+                <button type="submit">Add Ticket</button>
+            </form>
+        </div>
+
+        <div class="tickets-container">
+            <h2>All Tickets</h2>
+            <div id="ticketsList"></div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
